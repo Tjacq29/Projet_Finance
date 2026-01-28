@@ -1,0 +1,13 @@
+prefix=c:/wamp64/www/Projet_Finance/.conda/Library
+exec_prefix=c:/wamp64/www/Projet_Finance/.conda/Library
+libdir=c:/wamp64/www/Projet_Finance/.conda/Library/lib
+sharedlibdir=c:/wamp64/www/Projet_Finance/.conda/Library/lib
+includedir=c:/wamp64/www/Projet_Finance/.conda/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
